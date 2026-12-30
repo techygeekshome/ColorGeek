@@ -9,10 +9,10 @@
 [![Version](https://img.shields.io/github/v/release/techygeekshome/ColorGeek?label=version&color=4c9bff)](https://github.com/techygeekshome/ColorGeek/releases)
 [![Platform](https://img.shields.io/badge/browser-Chrome%20%7C%20Edge%20%7C%20Firefox-0078d4)](#%EF%B8%8F-download--install)
 [![License](https://img.shields.io/badge/license-GPL--3.0-3fb950)](LICENSE)
-[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info)
+[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=colorgeek)
 [![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff5e5b)](https://ko-fi.com/techygeekshome)
 
-[Download](#%EF%B8%8F-download--install) · [Features](#-what-it-does) · [Privacy](#-privacy) · [Full guide](https://techygeekshome.info/browser-extensions/colorgeek/) · [License](#-license)
+[Download](#%EF%B8%8F-download--install) · [Features](#-what-it-does) · [Privacy](#-privacy) · [Full guide](https://techygeekshome.info/browser-extensions/colorgeek/?utm_source=github&utm_medium=referral&utm_campaign=colorgeek) · [License](#-license)
 
 </div>
 
@@ -26,7 +26,7 @@
 
 Pick any colour on your screen and copy it as HEX, RGB or HSL. ColorGeek keeps your recent colours, checks contrast against white and black, and exports your palette as CSS variables or JSON.
 
-The full guide, with every step explained, is on [TechyGeeksHome](https://techygeekshome.info/browser-extensions/colorgeek/).
+The full guide, with every step explained, is on [TechyGeeksHome](https://techygeekshome.info/browser-extensions/colorgeek/?utm_source=github&utm_medium=referral&utm_campaign=colorgeek).
 
 ## 📸 Screenshots
 
@@ -124,13 +124,13 @@ ColorGeek is free and always will be. If it saved you some time, you can [buy us
 
 ## 🐛 Support & contributing
 
-Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/ColorGeek/issues) or [get in touch](https://techygeekshome.info/contact/). Pull requests are welcome.
+Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/ColorGeek/issues) or [get in touch](https://techygeekshome.info/contact/?utm_source=github&utm_medium=referral&utm_campaign=colorgeek). Pull requests are welcome.
 
 ## 📄 License
 
 GPL-3.0. Free for everyone, including commercial use.
 
-ColorGeek is an independent tool made by [TechyGeeksHome](https://techygeekshome.info).
+ColorGeek is an independent tool made by [TechyGeeksHome](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=colorgeek).
 
 © 2026 TechyGeeksHome.
 
@@ -138,8 +138,8 @@ ColorGeek is an independent tool made by [TechyGeeksHome](https://techygeekshome
 
 <div align="center">
 
-Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info)
+Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=colorgeek)
 
-[Website](https://techygeekshome.info) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
+[Website](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=colorgeek) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
 
 </div>
