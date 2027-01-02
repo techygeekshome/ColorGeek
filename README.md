@@ -118,6 +118,8 @@ You can change the shortcut at `chrome://extensions/shortcuts` (Chrome and Edge)
 
 ColorGeek has no account, no analytics and sends nothing anywhere. The picture of the page used by the magnifier stays in that page's memory and is thrown away as soon as you pick or cancel. Your colours are stored on your own computer.
 
+Guides and See what's new are links to our website. They are built in, and a page opens only when you click one. The link says which extension it came from, so we can count visits. It says nothing about you, and the extension itself sends nothing to us.
+
 ## ☕ Support
 
 ColorGeek is free and always will be. If it saved you some time, you can [buy us a coffee on Ko-fi](https://ko-fi.com/techygeekshome). Welcome, but never expected.
